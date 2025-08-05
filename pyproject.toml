@@ -1,0 +1,6 @@
+[project]
+name = "p3"
+version = "0.1.0"
+description = "Plist parser with search and splitting functionality for libimobiledevice output."
+requires-python = ">=3.13"
+dependencies = []
